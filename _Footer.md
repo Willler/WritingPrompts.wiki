@@ -1,1 +1,0 @@
-![](https://pm1.narvii.com/6613/5f9772ec89eaf79548c21657db18e92ecdc5a48a_hq.jpg)
